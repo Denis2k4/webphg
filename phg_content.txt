@@ -1,0 +1,276 @@
+File dùng 5 họ font chính, mỗi họ có nhiều kiểu (Regular/Bold/Light/SemiBold/Medium...):
+Font Family
+Kiểu dùng
+Vai trò (suy đoán)
+Cormorant Garamond
+Bold, Bold Italic, Medium
+Font serif trang trọng — dùng cho tiêu đề lớn/chữ nhấn (VD "01.", "02.")
+Be Vietnam Pro
+Light, Regular, Medium, SemiBold, SemiBold Italic, Bold
+Font sans-serif chính — dùng cho nội dung, tiêu đề phụ, thông số
+Stavian
+Regular
+Có thể dùng cho logo/tên thương hiệu đặc biệt
+FzMiles
+(Type 1C)
+Font phụ, có thể dùng trang trí/số liệu
+Tất cả font đều được nhúng (embedded) trong file, đảm bảo hiển thị đúng khi mở trên máy khác.
+Bản sắc Việt Nam. Dấu ấn trường tồn.
+TẬP ĐOÀN PHÚ HỒ GIA
+THƯ NGỎ
+Kính gửi Quý Đối tác, Quý Nhà đầu tư và Quý Khách hàng,
+Việt Nam là một đất nước giàu lịch sử, giàu bản sắc văn hóa và sở hữu những cảnh quan thiên nhiên tuyệt đẹp. Nhưng trên tất cả, điều làm nên sức sống bền bỉ của dân tộc Việt Nam chính là những con người nhân hậu, chân thành, kiên cường và giàu lòng hiếu khách.
+Chúng tôi cho rằng một thương hiệu lưu trú không chỉ được tạo nên bởi những công trình đẹp hay những dịch vụ chất lượng, mà trước hết phải được xây dựng bởi những con người biết yêu nghề, trân trọng văn hóa dân tộc, tự hào về đất nước mình và luôn đặt khách hàng ở vị trí trung tâm của mọi suy nghĩ và hành động.
+Từ niềm tin ấy, Tập đoàn Phú Hồ Gia được thành lập với khát vọng “góp phần hoàn thiện chất lượng du lịch Việt Nam” thông qua việc kiến tạo những thương hiệu lưu trú mang bản sắc Việt Nam. Nền tảng của hành trình ấy chính là “con người Phú Hồ Gia” – những con người làm việc bằng trí tuệ, tâm huyết, tinh thần trách nhiệm và khát khao cống hiến, cùng chung niềm tin vào những giá trị tốt đẹp và sự phát triển bền vững.
+Chúng tôi luôn trân trọng và chào đón Quý Đối tác, Quý Nhà đầu tư và Quý Khách hàng cùng đồng hành với Tập đoàn Phú Hồ Gia trên hành trình kiến tạo những giá trị tích cực, góp phần đưa các thương hiệu lưu trú mang bản sắc Việt Nam ngày càng được khách hàng yêu mến, đối tác tin tưởng và thế giới ghi nhận.
+HỒ ĐẠI THỨC
+Nhà sáng lập & Chủ tịch Hội đồng Quản trị — Tập đoàn Phú Hồ Gia
+01. TẬP ĐOÀN PHÚ HỒ GIA (PHG)
+Thành lập năm 2019, Tập đoàn Phú Hồ Gia (Tập đoàn PHG) là tập đoàn chuyên đầu tư, phát triển và vận hành bất động sản du lịch, lưu trú theo mô hình Boutique Hospitality, hướng tới du lịch xanh và phát triển bền vững.
+Trong suốt quá trình phát triển, Tập đoàn PHG luôn kiên định với định hướng gìn giữ và lan tỏa bản sắc văn hóa Việt Nam, phát triển du lịch xanh và sử dụng tài nguyên có trách nhiệm. Mỗi dự án đều được nghiên cứu và phát triển trên tinh thần hài hòa giữa hiệu quả đầu tư, bảo tồn thiên nhiên và đóng góp tích cực cho cộng đồng địa phương, tạo nền tảng phát triển chuyên sâu, nhất quán và định hướng dài hạn.
+Ba trụ cột định hướng
+MÔ HÌNH BOUTIQUE — Tinh tế & khác biệt trong từng trải nghiệm
+DI SẢN HỒN VIỆT — Gìn giữ và lan tỏa bản sắc Việt Nam
+KIẾN TẠO BỀN VỮNG — Phát triển du lịch xanh, hướng tới tương lai bền vững
+02. NỀN TẢNG NĂNG LỰC
+Năng lực của Tập đoàn PHG được khẳng định qua việc làm chủ trọn vẹn chuỗi giá trị dự án, đảm bảo sự liền mạch và tối ưu hóa trong từng giai đoạn.
+#
+Giai đoạn
+01
+Nghiên cứu thị trường
+02
+Tạo lập quỹ đất chiến lược (Vị trí đắc địa – Văn hóa – Thiên nhiên – Con người)
+03
+Giải phóng mặt bằng & hoàn thiện pháp lý minh bạch
+04
+Phát triển dự án
+05
+Đầu tư xây dựng
+06
+Xây dựng & phát triển thương hiệu
+07
+Quản lý và vận hành
+08
+Gia tăng giá trị tài sản & phát triển bền vững
+Nghiên cứu thị trường, tạo lập quỹ đất
+Tập đoàn PHG ưu tiên nghiên cứu và tạo lập những quỹ đất có vị trí đắc địa, có tiềm năng phát triển du lịch bền vững — “một điểm đến khác biệt luôn bắt đầu từ một địa điểm có bản sắc và khả năng tạo dựng giá trị lâu dài”.
+Phát triển, đầu tư dự án
+Tập đoàn PHG trực tiếp thực hiện công tác giải phóng mặt bằng, hoàn thiện pháp lý theo hướng minh bạch, phát triển dự án và đầu tư xây dựng nhằm bảo đảm sự thống nhất, đồng bộ về chất lượng ngay từ nền móng.
+Xây dựng thương hiệu, quản lý vận hành
+Bên cạnh việc phát triển tài sản, Tập đoàn PHG trực tiếp xây dựng thương hiệu và tổ chức quản lý vận hành theo hệ thống tiêu chuẩn thống nhất của Tập đoàn, góp phần duy trì chất lượng dịch vụ và gia tăng giá trị lâu dài cho mỗi dự án.
+03. DẤU ẤN KHÁC BIỆT
+Đằng sau mỗi dự án và thương hiệu mang tên Tập đoàn Phú Hồ Gia, dấu ấn khác biệt thực sự được nuôi dưỡng từ sâu bên trong. Đó là sự hội tụ của một triết lý phát triển kiên định, đội ngũ con người đầy tâm huyết và cách tiếp cận nhất quán trong suốt hành trình kiến tạo.
+Con người là nền tảng của mọi giá trị
+Đối với Tập đoàn PHG, tài sản quý giá nhất không phải là đất đai hay những công trình hiện hữu, mà chính là con người. Chúng tôi xây dựng một tập thể đoàn kết, cùng sẻ chia, cùng học hỏi và cùng nuôi dưỡng khát vọng kiến tạo tương lai bằng sự tận tâm, tinh thần trách nhiệm, tính chuyên nghiệp và văn hóa đồng hành.
+Chính những con người ấy đã tạo nên bản sắc riêng và sức mạnh nội tại của Tập đoàn PHG trên hành trình phát triển.
+TẬN TÂM
+TRÁCH NHIỆM
+ĐỒNG HÀNH
+Định vị chuyên biệt trong lĩnh vực lưu trú
+Ngay từ khi thành lập, Tập đoàn PHG lựa chọn tập trung duy nhất vào lĩnh vực kinh doanh lưu trú (khách sạn & nghỉ dưỡng, căn hộ dịch vụ cao cấp).
+Sự kiên định này giúp Tập đoàn tích lũy kinh nghiệm chuyên sâu, không ngừng hoàn thiện tiêu chuẩn vận hành và xây dựng lợi thế cạnh tranh bền vững trong ngành khách sạn, căn hộ dịch vụ và khu nghỉ dưỡng.
+Kiên định với mô hình lưu trú Boutique
+Tập đoàn PHG không theo đuổi quy mô đại trà mà lựa chọn phát triển các sản phẩm lưu trú mang tính cá nhân hóa, đề cao chất lượng dịch vụ, trải nghiệm khách hàng, sự hài hòa với thiên nhiên và bản sắc riêng của từng điểm đến.
+CÁ NHÂN HÓA
+BẢN SẮC RIÊNG
+TRẢI NGHIỆM ĐỘC BẢN
+Làm chủ toàn bộ chuỗi giá trị
+Từ nghiên cứu thị trường, tạo lập quỹ đất, giải phóng mặt bằng, hoàn thiện pháp lý đến phát triển dự án, đầu tư xây dựng, xây dựng thương hiệu và quản lý vận hành, Tập đoàn PHG trực tiếp tham gia và làm chủ toàn bộ quá trình phát triển của một dự án lưu trú.
+Điều này giúp Tập đoàn bảo đảm sự thống nhất từ ý tưởng kinh doanh, ngôn ngữ thiết kế, tư duy xây dựng đến vận hành; đồng thời kiểm soát chất lượng, tối ưu hiệu quả đầu tư và gia tăng giá trị tài sản theo thời gian.
+Gìn giữ bản sắc văn hóa và phát triển du lịch xanh
+Mỗi công trình của Tập đoàn PHG là sự kết tinh giữa bản sắc văn hóa Việt, vẻ đẹp nguyên bản của thiên nhiên và triết lý phát triển bền vững.
+VĂN HÓA
+CON NGƯỜI
+THIÊN NHIÊN
+BỀN VỮNG
+Kiến tạo giá trị trường tồn
+Tập đoàn PHG nhìn nhận mỗi không gian lưu trú như một dấu ấn vượt thời gian, nơi giá trị không ngừng thăng hoa theo năm tháng và san sẻ sự thịnh vượng đến đối tác, khách hàng cùng cộng đồng, xã hội.
+Gói trọn niềm tự hào dân tộc vào từng trải nghiệm, hành trình kiến tạo này chính là một lời cam kết sâu sắc: góp phần từng bước nâng cao chất lượng du lịch Việt Nam và tạo dựng những di sản kiêu hãnh cho các thế hệ mai sau.
+04. HỆ SINH THÁI TẬP ĐOÀN PHÚ HỒ GIA
+Tập đoàn PHG vận hành theo mô hình hệ sinh thái chuyên biệt, nơi mỗi đơn vị đóng vai trò một mắt xích then chốt trong chuỗi giá trị khép kín – từ định hướng phát triển, đầu tư cho đến vận hành.
+Phân khúc nghỉ dưỡng Boutique xanh
+Blue World (Thế Giới Xanh)
+Cây Lá Đỏ
+Thác Dray H'Linh
+PHG Land
+Đơn vị phụ trách nghiên cứu thị trường, tạo lập quỹ đất, phát triển dự án và quản lý danh mục tài sản của Tập đoàn.
+La Sinfonía Việt Nam
+Đơn vị quản lý và vận hành các thương hiệu khách sạn, căn hộ dịch vụ và sản phẩm lưu trú thuộc Tập đoàn PHG.
+Thế Giới Xanh Việt Nam
+Đơn vị phát triển các dự án nghỉ dưỡng gắn với thiên nhiên và không gian trải nghiệm. Các dự án đang được triển khai và nghiên cứu gồm:
+Thế Giới Xanh Kê Gà – Bình Thuận
+Cây Lá Đỏ – Lâm Đồng
+Thác Dray H'Linh – Đắk Lắk
+Moneta Việt Nam
+Thương hiệu khách sạn “boutique trong ngõ” quy mô tinh gọn, tập trung tại các đô thị và điểm đến du lịch trọng điểm.
+La Sinfonía Travel
+Đơn vị lữ hành và phát triển sản phẩm du lịch.
+Home by La Sinfonía
+Thương hiệu căn hộ dịch vụ dành cho khách hàng lưu trú trung và dài hạn.
+Sự cộng hưởng giữa các đơn vị thành viên giúp Tập đoàn PHG tối ưu hóa năng lực trên toàn chuỗi giá trị, tạo nền tảng vững chãi cho hành trình tăng trưởng dài hạn của Tập đoàn.
+05. DẤU ẤN PHÁT TRIỂN
+Với năng lực phát triển tích hợp, Tập đoàn PHG đã và đang từng bước hình thành hệ sinh thái lưu trú mang bản sắc Việt Nam, hướng tới phát triển du lịch xanh, bền vững và tạo ra những giá trị trường tồn.
+Hệ thống khách sạn Boutique 4 sao
+La Sinfonía Del Rey Hotel & Spa
+33-35 Hàng Dầu, Hoàn Kiếm, Hà Nội, Việt Nam
+Tập đoàn PHG trực tiếp tạo lập quỹ đất
+Trực tiếp quản lý xây dựng
+Trực tiếp xây dựng thương hiệu
+Trực tiếp quản lý và vận hành
+48 Phòng lưu trú | 08 Phòng Spa | 01 Nhà hàng | 01 Skybar
+La Sinfonía Majesty Hotel & Spa
+01-01B Cầu Gỗ, Hoàn Kiếm, Hà Nội, Việt Nam
+Tập đoàn PHG trực tiếp tạo lập quỹ đất
+Trực tiếp quản lý xây dựng
+Trực tiếp xây dựng thương hiệu
+Trực tiếp quản lý và vận hành
+27 Phòng lưu trú | 04 Phòng Spa | 01 Nhà hàng | 01 Skybar
+La Sinfonía Citadel Hotel & Spa
+12-14 Đình Ngang, Cửa Nam, Hà Nội, Việt Nam
+Tập đoàn PHG trực tiếp tạo lập quỹ đất
+Trực tiếp quản lý xây dựng
+Trực tiếp xây dựng thương hiệu
+Trực tiếp quản lý và vận hành
+27 Phòng lưu trú | 04 Phòng Spa | 01 Nhà hàng | 01 Skybar
+La Sinfonía Sanjose Hotel & Spa
+4-6 Bảo Khánh, Hoàn Kiếm, Hà Nội, Việt Nam
+Tập đoàn PHG trực tiếp tạo lập quỹ đất
+Đang trực tiếp quản lý xây dựng (đã hoàn thành phần xây dựng thô)
+29 Phòng lưu trú | 04 Phòng Spa | 01 Nhà hàng | 01 Skybar
+Moneta Van Kiep
+23-25 Vạn Kiếp, Cửa Nam, Hà Nội, Việt Nam
+Tập đoàn PHG trực tiếp tạo lập quỹ đất
+Đang trực tiếp quản lý xây dựng (đã hoàn thành phần xây dựng thô)
+29 Phòng lưu trú
+Hệ thống căn hộ dịch vụ — Home by La Sinfonía Việt Nam
+Dự án
+Địa chỉ
+Số căn hộ dịch vụ
+Đại Cồ Việt
+Số 4-6 ngõ 31 Đại Cồ Việt, Hai Bà Trưng, Hà Nội
+07
+Tông Đản
+Số 5 ngõ 18 Tông Đản, Hoàn Kiếm, Hà Nội
+04
+Triệu Việt Vương
+Số 6 ngõ 25 Triệu Việt Vương, Hai Bà Trưng, Hà Nội
+03
+Cả ba dự án đều do Tập đoàn PHG trực tiếp tạo lập quỹ đất, quản lý và đầu tư xây dựng, xây dựng thương hiệu, quản lý và vận hành.
+Danh mục dự án đang phát triển
+Khu nghỉ dưỡng của Công ty Cổ phần Du lịch Thế Giới Xanh và các dự án lân cận thuộc tỉnh Bình Thuận cũ (nay là tỉnh Lâm Đồng). Dự án nghỉ dưỡng ven biển được phát triển theo định hướng du lịch xanh, hài hòa với thiên nhiên và bản sắc địa phương, hướng tới trở thành điểm đến nghỉ dưỡng chất lượng cao tại khu vực Nam Trung Bộ, Việt Nam. Bao gồm: Kê Gà (Bình Thuận/Lâm Đồng), Cây Lá Đỏ (Bảo Lâm, Lâm Đồng), Dray H'Linh (Đắk Lắk).
+La Sinfonía Kê Gà 1 (Thế Giới Xanh 1)
+Dự án nghỉ dưỡng biển quy mô 4,1 ha, sở hữu 200m mặt biển riêng tại mũi Kê Gà – khu vực được đánh giá là một trong những điểm đến ven biển giàu tiềm năng phát triển du lịch nghỉ dưỡng tại Việt Nam. Dự án đối diện Hải đăng Kê Gà, biểu tượng lịch sử được xây dựng từ năm 1900, đồng thời hưởng lợi từ hệ thống hạ tầng kết nối chiến lược gồm cao tốc Dầu Giây – Phan Thiết, Sân bay Quốc tế Long Thành và Sân bay Quốc tế Bình Thuận.
+Định hướng phát triển: Nghỉ dưỡng sinh thái 5 sao mang bản sắc địa phương, hài hòa với thiên nhiên và văn hóa Chăm bản địa.
+Diện tích pháp lý: 2,7 ha | Diện tích thực tế: 4,1 ha
+Bờ biển riêng: 200 m
+Khoảng cách đến sân bay: 35 ~ 90 km
+La Sinfonía Kê Gà 2 (Thế Giới Xanh 2)
+Quỹ đất gần 1 ha nằm đối diện dự án La Sinfonía Kê Gà, sở hữu địa hình đồi thoải tự nhiên với tầm nhìn trực diện biển và Hải đăng Kê Gà. Dự án được định hướng phát triển như một khu nghỉ dưỡng độc lập hoặc giai đoạn mở rộng tiếp theo của tổ hợp La Sinfonía Kê Gà.
+Định hướng: Nghỉ dưỡng sinh thái 5 sao
+Diện tích pháp lý: ~1 ha | Khoảng cách đến biển: 200 m
+La Sinfonía Kê Gà 3 (Thế Giới Xanh 3)
+Quỹ đất gần 2,4 ha tiếp nối cụm dự án La Sinfonía Kê Gà, sở hữu địa hình đồi tự nhiên và tầm nhìn hướng biển đặc sắc. Dự án được quy hoạch như một thành phần trong hệ sinh thái nghỉ dưỡng Kê Gà, gia tăng quy mô và trải nghiệm cho toàn bộ điểm đến.
+Định hướng: Nghỉ dưỡng sinh thái 5 sao
+Diện tích pháp lý: 2,4 ha | Khoảng cách đến biển: 500 m
+Thế Giới Xanh 4
+Quỹ đất hơn 5.000 m² tại khu vực Tân Thành, nằm trên trục đường ven biển 719B và cách bãi biển Cây Găng khoảng 300 m. Vị trí thuận lợi cho mô hình nghỉ dưỡng quy mô nhỏ, khai thác trải nghiệm gần gũi thiên nhiên.
+Định hướng: Nghỉ dưỡng sinh thái Boutique 4 sao
+Diện tích: ≥ 5.000 m² | Khoảng cách đến biển: ~300 m
+Thế Giới Xanh 5
+Quỹ đất gần 1 ha tại khu vực Tân Hải, sở hữu mặt tiền đường 719B và khả năng kết nối trực tiếp tới các điểm du lịch ven biển trọng điểm. Dự án được định hướng trở thành điểm nghỉ dưỡng boutique phục vụ nhu cầu lưu trú trải nghiệm và nghỉ dưỡng ngắn ngày.
+Định hướng: Nghỉ dưỡng sinh thái Boutique 4 sao
+Diện tích: ≤ 1 ha | Khoảng cách đến biển: ~300 m
+La Sinfonía Cây Lá Đỏ Retreat
+Dự án nghỉ dưỡng sinh thái nằm giữa không gian rừng và cảnh quan cao nguyên đặc trưng của Lâm Đồng, được định hướng phát triển theo mô hình nghỉ dưỡng gần gũi thiên nhiên và phát triển bền vững. Dự án sở hữu quỹ đất 2,2 ha, bao gồm 1.200 m² đất ở, nổi bật với tầm nhìn rộng mở và biểu tượng cây lá đỏ cổ thụ độc đáo của khu vực Bảo Lâm.
+Định hướng: Nghỉ dưỡng sinh thái xanh
+Diện tích pháp lý: 2,2 ha | Diện tích xây dựng: 1.200 m²
+La Sinfonía Dray H'Linh Retreat
+Dự án nghỉ dưỡng sinh thái sở hữu vị trí biệt lập bên thác Dray H'Linh, một trong những thắng cảnh tự nhiên nổi bật của Tây Nguyên. Với quy mô sử dụng thực tế khoảng 5 ha và 450 m mặt sông hướng thác, dự án được phát triển trên nền tảng khai thác giá trị cảnh quan thiên nhiên, hệ sinh thái bản địa và trải nghiệm nghỉ dưỡng chuyên biệt.
+Lấy cảm hứng từ mô hình Retreat Destination, La Sinfonía Dray H'Linh hướng tới trở thành điểm đến nghỉ dưỡng khác biệt của khu vực Tây Nguyên, kết hợp giữa thiên nhiên nguyên bản, trải nghiệm chữa lành và bản sắc văn hóa địa phương.
+Định hướng: Nghỉ dưỡng sinh thái cao cấp
+Diện tích pháp lý: 2,1 ha | Diện tích thực tế: ~5 ha
+Mặt sông hướng thác: 450 m | Khoảng cách tới sân bay Buôn Ma Thuột: 17 km
+Toàn bộ các khách sạn và khu nghỉ dưỡng trong hệ sinh thái đều được Tập đoàn PHG trực tiếp nghiên cứu cơ hội đầu tư, tạo lập quỹ đất, giải phóng mặt bằng, phát triển dự án, đầu tư xây dựng, xây dựng thương hiệu và quản lý vận hành.
+Đó không chỉ là mô hình phát triển của Tập đoàn PHG mà còn là cam kết về chất lượng, sự nhất quán và trách nhiệm đối với mỗi tài sản được kiến tạo, góp phần xây dựng những điểm đến mang đậm bản sắc Việt Nam và có giá trị bền vững theo thời gian.
+06. GIẢI THƯỞNG & SỰ GHI NHẬN QUỐC TẾ
+Đối với Tập đoàn Phú Hồ Gia, mỗi giải thưởng không phải là đích đến mà là sự ghi nhận của khách hàng, đối tác và các tổ chức uy tín quốc tế đối với chất lượng dịch vụ, năng lực vận hành và những giá trị mà Tập đoàn kiên định theo đuổi.
+Trên hành trình góp phần hoàn thiện chất lượng du lịch Việt Nam, các thương hiệu do Tập đoàn PHG trực tiếp tạo lập, đầu tư xây dựng và quản lý vận hành đã từng bước khẳng định vị thế trên bản đồ du lịch khu vực và thế giới.
+Thương hiệu
+Năm
+Giải thưởng
+La Sinfonía Del Rey Hotel & Spa
+2021
+Top 3 khách sạn có rooftop đẹp nhất thế giới - TripAdvisor bình chọn
+2023
+Top 25 khách sạn hàng đầu thế giới (hạng 16), Top 1 Việt Nam và Top 7 Châu Á – TripAdvisor bình chọn
+2024
+Top 12 khách sạn hàng đầu châu Á & Top 3 Việt Nam – TripAdvisor bình chọn
+2025
+Top 100 Khách sạn Instagrammable tại Châu Á
+2026
+Top 10 khách sạn hàng đầu thế giới (hạng 10), Top 3 Châu Á và Top 2 Việt Nam – TripAdvisor bình chọn
+La Sinfonía Majesty Hotel & Spa
+2024
+Top 6 khách sạn boutique thế giới & châu Á (Tripadvisor)
+2024–2025
+2 năm liên tiếp lọt Top 1% khách sạn tốt nhất Châu Á – hạng mục Cultural Hotel (Trip.com)
+2025
+Top 3 Boutique Hotels tốt nhất tại châu Á và thế giới – TripAdvisor bình chọn
+La Sinfonía Citadel Hotel & Spa
+2024
+Tripadvisor Travelers' Choice (Top 10%) & Top 1% khách sạn tốt nhất châu Á – hạng mục Cultural Hotel (Trip.com)
+2024–2025
+2 năm liên tiếp Top 1% khách sạn tốt nhất Châu Á – Cultural Hotel (Trip.com)
+2025
+Travelers' Choice Best of the Best – Top 13 khách sạn boutique hàng đầu Châu Á (Tripadvisor)
+The Rhythms Restaurant
+2022
+Xếp hạng 5/25 nhà hàng Fine dining hàng đầu Việt Nam – TripAdvisor bình chọn
+2023–2025
+Nhà hàng Fine Dining số 1 Việt Nam 3 năm liên tiếp, Top 3 Châu Á & Top 13 thế giới
+Sự ghi nhận lớn nhất
+Đối với Tập đoàn Phú Hồ Gia, những bảng xếp hạng và giải thưởng quốc tế là niềm tự hào nhưng không phải là mục tiêu cuối cùng.
+Giá trị lớn nhất mà Tập đoàn PHG đạt được chính là sự tin tưởng của khách hàng, sự đồng hành của đối tác và niềm tự hào khi những thương hiệu lưu trú do người Việt Nam kiến tạo ngày càng được thế giới ghi nhận.
+Đó cũng là động lực để toàn thể đội ngũ Tập đoàn PHG tiếp tục nỗ lực, không ngừng nâng cao chất lượng dịch vụ, kiên định với định hướng du lịch xanh, phát triển bền vững và góp phần đưa hình ảnh du lịch Việt Nam vươn xa trên bản đồ thế giới.
+07. TẦM NHÌN VÀ CHIẾN LƯỢC PHÁT TRIỂN
+Tầm nhìn
+Trở thành tập đoàn hàng đầu Việt Nam trong lĩnh vực đầu tư, phát triển và vận hành bất động sản du lịch, lưu trú theo mô hình Boutique Hospitality; xây dựng hệ sinh thái đa thương hiệu được quốc tế ghi nhận và góp phần đưa du lịch Việt Nam phát triển theo hướng xanh, bền vững.
+Chiến lược phát triển — Quy mô (đến 2040)
+Theo chiến lược phát triển dài hạn (2040), Tập đoàn PHG hướng tới xây dựng một hệ sinh thái lưu trú quy mô quốc gia, tiếp tục kiên định với định hướng phát triển du lịch xanh, phát triển bền vững với các mục tiêu:
+Chỉ tiêu
+Mục tiêu
+Định giá mục tiêu
+1B+ (USD)
+Doanh thu thường niên
+150M
+Hotels & Resorts
+70
+Phòng lưu trú
+3.500
+ADR bình quân
+110
+Địa điểm trọng điểm
+Tập đoàn PHG tập trung phát triển hệ thống tại các trung tâm du lịch, văn hóa và kinh tế trọng điểm của Việt Nam, bao gồm:
+Thành phố Hà Nội
+Thành phố Hồ Chí Minh
+Thành phố Hội An
+Thành phố Đà Lạt
+Đảo Phú Quốc
+Thành phố Nha Trang
+5 trụ cột chiến lược phát triển
+01. Tập trung phát triển lĩnh vực lưu trú & nghỉ dưỡng — Tập trung duy nhất vào lĩnh vực lưu trú nhằm xây dựng năng lực chuyên môn sâu và lợi thế cạnh tranh bền vững.
+02. Hệ sinh thái đa thương hiệu — Tiếp tục đầu tư và mở rộng các thương hiệu La Sinfonía Việt Nam, Thế Giới Xanh và Moneta Việt Nam, đồng thời hoàn thiện hệ sinh thái thông qua PHG Land và La Sinfonía Travel.
+03. Quỹ đất chiến lược — Ưu tiên nghiên cứu và tạo lập các quỹ đất có vị trí đắc địa, gắn với giá trị văn hóa, thiên nhiên và tiềm năng phát triển du lịch lâu dài.
+04. Chuyển đổi số — Hoàn thiện hệ thống quản trị hiện đại, minh bạch; đẩy mạnh ứng dụng công nghệ và chuyển đổi số nhằm nâng cao hiệu quả vận hành và trải nghiệm khách hàng.
+05. Hợp tác chiến lược — Mở rộng hợp tác với các nhà đầu tư và đối tác trong nước, quốc tế trên tinh thần chia sẻ giá trị, phát triển bền vững và cùng kiến tạo tương lai.
+08. ĐỒNG HÀNH KIẾN TẠO GIÁ TRỊ TRƯỜNG TỒN
+Trong hành trình phát triển của mình, Tập đoàn Phú Hồ Gia hiểu rằng những giá trị bền vững không được tạo nên bởi một cá nhân hay một doanh nghiệp đơn lẻ, mà được hình thành từ sự đồng hành của những con người và tổ chức có chung tầm nhìn, cùng chia sẻ những giá trị tốt đẹp và cùng hướng tới lợi ích lâu dài.
+Chúng tôi không tìm kiếm những mối quan hệ hợp tác ngắn hạn. Điều Tập đoàn PHG hướng tới là xây dựng những mối quan hệ dựa trên sự tin tưởng, minh bạch, trách nhiệm và cùng phát triển, nơi các bên cùng chia sẻ tầm nhìn, phát huy thế mạnh và tạo dựng những giá trị bền vững.
+Với nền tảng đã được xây dựng cùng khát vọng không ngừng cống hiến cho ngành du lịch Việt Nam, Tập đoàn PHG luôn sẵn sàng hợp tác với các nhà đầu tư, đối tác và tổ chức trong nước cũng như quốc tế để cùng kiến tạo những dự án có giá trị lâu dài.
+Chúng tôi luôn trân trọng và chào đón Quý Đối tác, Quý Nhà đầu tư và Quý Khách hàng cùng đồng hành với Tập đoàn Phú Hồ Gia trên hành trình xây dựng những thương hiệu lưu trú mang bản sắc Việt Nam và tạo dựng những giá trị trường tồn cho hôm nay và các thế hệ mai sau.
+“Khát vọng của chúng tôi không chỉ là kiến tạo những điểm đến được thế giới biết đến, mà còn là góp phần để bạn bè quốc tế thêm yêu văn hóa, con người và đất nước Việt Nam thông qua những thương hiệu lưu trú mang bản sắc Việt Nam.”
+Thông tin liên hệ
+Trụ sở chính: Số 6 Hồ Xuân Hương, phường Hai Bà Trưng, thành phố Hà Nội, Việt Nam
+Website: www.lasinfoniavietnam.com
+Email: chairman@phuhogiagroup.com
+Số điện thoại: (+84) 24 3828 5599
