@@ -48,6 +48,7 @@ export const metadata = {
   title: 'La Sinfonía Del Rey Hotel & Spa | PHG Group',
   description:
     'La Sinfonía Del Rey Hotel & Spa tại 33-35 Hàng Dầu, Hoàn Kiếm, Hà Nội — 48 phòng lưu trú, 8 phòng Spa, 1 nhà hàng và 1 Skybar.',
+  alternates: { canonical: '/khach-san/del-rey' },
 };
 
 export default function DelReyPage() {

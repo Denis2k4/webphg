@@ -2,19 +2,11 @@
 
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { Be_Vietnam_Pro } from "next/font/google";
+import { useLocale } from "next-intl";
 import Navigation from "../components/Navigation";
 import Footer from "../components/Footer";
 import Story from "../components/Story";
 import Capabilities from "../components/Capabilities";
-import Differentiators from "@/app/components/Differentiators";
-
-// Font Be Vietnam Pro dùng chung cho toàn trang
-const beVietnamPro = Be_Vietnam_Pro({
-  subsets: ["vietnamese"],
-  weight: ["300", "400", "500", "600", "700", "800"],
-  display: "swap",
-});
 
 const differences = [
   {
@@ -53,6 +45,11 @@ const differences = [
 ];
 
 export default function VePHGPage() {
+  const locale = useLocale();
+  const belief =
+    locale === "en"
+      ? "Guided by that belief, Phu Ho Gia Group was founded with the aspiration to “help elevate the quality of Vietnamese tourism” by creating hospitality brands rooted in Vietnamese identity. At the heart of this journey are the “people of Phu Ho Gia” — individuals who work with intelligence, dedication, responsibility and a desire to contribute, united by a shared belief in positive values and sustainable development."
+      : "Từ niềm tin ấy, Tập đoàn Phú Hồ Gia được thành lập với khát vọng “góp phần hoàn thiện chất lượng du lịch Việt Nam” thông qua việc kiến tạo những thương hiệu lưu trú mang bản sắc Việt Nam. Nền tảng của hành trình ấy chính là “con người Phú Hồ Gia” — những con người làm việc bằng trí tuệ, tận tâm, tinh thần trách nhiệm và khát khao cống hiến, cùng chung niềm tin vào những giá trị tốt đẹp và sự phát triển bền vững.";
   const containerVariants = {
     hidden: { opacity: 0 },
     visible: {
@@ -71,7 +68,7 @@ export default function VePHGPage() {
   } as const;
 
   return (
-    <div className={beVietnamPro.className}>
+    <div>
       <Navigation />
       <main>
         {/* HERO */}
@@ -156,14 +153,7 @@ export default function VePHGPage() {
                   khách hàng ở vị trí trung tâm của mọi suy nghĩ và hành động.
                 </p>
                 <p>
-                  Từ niềm tin ấy, Tập đoàn Phú Hồ Gia được thành lập với khát
-                  vọng &ldquo;góp phần hoàn thiện chất lượng du lịch Việt
-                  Nam&rdquo; thông qua việc kiến tạo những thương hiệu lưu trú
-                  mang bản sắc Việt Nam. Nền tảng của thành trình ấy chính là
-                  &ldquo;con người Phú Hồ Gia&rdquo; — những con người làm việc
-                  bằng trí tuệ, tận tâm, tinh thần trách nhiệm và khát khao cống
-                  hiến, cùng chung niềm tin vào những giá trị tốt đẹp và sự phát
-                  triển bền vững.
+                  {belief}
                 </p>
                 <p>
                   Chúng tôi luôn trân trọng và chào đón Quý Đối tác, Quý Nhà đầu

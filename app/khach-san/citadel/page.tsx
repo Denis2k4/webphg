@@ -39,6 +39,7 @@ export const metadata = {
   title: 'La Sinfonía Citadel Hotel & Spa | PHG Group',
   description:
     'La Sinfonía Citadel Hotel & Spa tại 12-14 Đình Ngang, Cửa Nam, Hà Nội — 27 phòng lưu trú, 4 phòng Spa, 1 nhà hàng và 1 Skybar.',
+  alternates: { canonical: '/khach-san/citadel' },
 };
 
 export default function CitadelPage() {

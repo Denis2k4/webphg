@@ -1,24 +1,16 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import { useLocale, useTranslations } from "next-intl";
+import { useRouter } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
-
-const navigationItems = [
-  { label: "Về PHG", href: "/ve-phg" },
-  { label: "Hệ Sinh Thái", href: "/#ecosystem" },
-  { label: "Khách Sạn", href: "/khach-san" },
-  { label: "Dự Án", href: "/#projects" },
-  { label: "Giải Thưởng", href: "/giai-thuong" },
-  { label: "Tầm Nhìn", href: "/tam-nhin" },
-] as const;
 
 const focusableSelector =
   'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
 
 type Locale = "vi" | "en";
-const LOCALE_STORAGE_KEY = "phg-locale";
 
 function NavLink({
   children,
@@ -52,20 +44,22 @@ function LanguageSwitcher({
   scrolled,
   locale,
   onChange,
-  className = "",
+  className = "inline-flex",
+  ariaLabel,
 }: {
   scrolled: boolean;
   locale: Locale;
   onChange: (locale: Locale) => void;
   className?: string;
+  ariaLabel: string;
 }) {
   const options: Locale[] = ["vi", "en"];
 
   return (
     <div
       role="group"
-      aria-label="Chọn ngôn ngữ"
-      className={`inline-flex items-center rounded-full border p-0.5 text-[10px] font-medium tracking-wider transition-colors duration-500 xl:text-[11px] ${
+      aria-label={ariaLabel}
+      className={`items-center rounded-full border p-0.5 text-[10px] font-medium tracking-wider transition-colors duration-500 xl:text-[11px] ${
         scrolled
           ? "border-black/10 bg-black/[0.03]"
           : "border-white/20 bg-white/10 backdrop-blur-md"
@@ -99,9 +93,20 @@ function LanguageSwitcher({
 }
 
 export default function Navigation() {
+  const t = useTranslations("Navigation");
+  const activeLocale = useLocale();
+  const router = useRouter();
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
-  const [locale, setLocaleState] = useState<Locale>("vi");
+  const locale: Locale = activeLocale === "en" ? "en" : "vi";
+  const navigationItems = [
+    { label: t("about"), href: "/ve-phg" },
+    { label: t("ecosystem"), href: "/he-sinh-thai" },
+    { label: t("hotels"), href: "/khach-san" },
+    { label: t("projects"), href: "/du-an" },
+    { label: t("awards"), href: "/giai-thuong" },
+    { label: t("vision"), href: "/tam-nhin" },
+  ];
   const [failedLogoVariants, setFailedLogoVariants] = useState<
     Partial<Record<"dark" | "light", boolean>>
   >({});
@@ -144,21 +149,10 @@ export default function Navigation() {
     }
   }, [closeMobileMenu, mobileOpen]);
 
-  useEffect(() => {
-    const saved = window.localStorage.getItem(LOCALE_STORAGE_KEY);
-    if (saved === "vi" || saved === "en") {
-      setLocaleState(saved);
-    }
-  }, []);
-
   const handleLocaleChange = useCallback((next: Locale) => {
-    setLocaleState(next);
-    window.localStorage.setItem(LOCALE_STORAGE_KEY, next);
-    document.cookie = `NEXT_LOCALE=${next}; path=/; max-age=31536000`;
-    window.dispatchEvent(
-      new CustomEvent("phg-locale-change", { detail: next }),
-    );
-  }, []);
+    document.cookie = `NEXT_LOCALE=${next}; path=/; max-age=31536000; samesite=lax`;
+    router.refresh();
+  }, [router]);
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 50);
@@ -253,7 +247,7 @@ export default function Navigation() {
     <>
       <nav
         ref={navigationRef}
-        aria-label="Điều hướng chính"
+        aria-label={t("mainNav")}
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-700 ${
           scrolled
             ? "bg-paper/95 backdrop-blur-xl border-b border-black/10 shadow-[0_12px_40px_rgba(0,0,0,0.06)] py-4"
@@ -267,7 +261,7 @@ export default function Navigation() {
               <Link
                 href="/"
                 className="relative h-10 w-[120px] flex-shrink-0 xl:h-12 xl:w-[140px]"
-                aria-label="Trang chủ PHG Group"
+                aria-label={t("home")}
                 onNavigate={closeOnNavigation}
               >
                 {logoFailed ? (
@@ -289,7 +283,7 @@ export default function Navigation() {
                         ? "https://res.cloudinary.com/dixp7zvtk/image/upload/v1776764975/Logo_PHG_1_zztqli.png"
                         : "https://res.cloudinary.com/dixp7zvtk/image/upload/v1776764666/Logo_PHG_while_oov7qz.png"
                     }
-                    alt="Tập đoàn Phú Hồ Gia"
+                    alt={t("company")}
                     sizes="(min-width: 1280px) 140px, 120px"
                     onError={() =>
                       setFailedLogoVariants((current) => ({
@@ -323,6 +317,7 @@ export default function Navigation() {
                 locale={locale}
                 onChange={handleLocaleChange}
                 className="hidden sm:inline-flex"
+                ariaLabel={t("language")}
               />
 
               {/* --- NÚT ĐẶT PHÒNG DESKTOP ĐÃ ĐƯỢC CẢI TIẾN --- */}
@@ -338,7 +333,7 @@ export default function Navigation() {
               >
                 {/* Hiệu ứng ánh kim lướt qua khi hover */}
                 <span className="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/30 to-transparent transition-transform duration-1000 group-hover:translate-x-full" />
-                <span className="relative z-10">LIÊN HỆ</span>
+                <span className="relative z-10">{t("contact")}</span>
               </Link>
 
               {/* Mobile menu toggle */}
@@ -349,7 +344,7 @@ export default function Navigation() {
                   scrolled ? "text-ink" : "text-white"
                 }`}
                 onClick={toggleMobileMenu}
-                aria-label={mobileOpen ? "Đóng menu" : "Mở menu"}
+                aria-label={mobileOpen ? t("closeMenu") : t("openMenu")}
                 aria-expanded={mobileOpen}
                 aria-controls="mobile-navigation"
               >
@@ -368,7 +363,7 @@ export default function Navigation() {
       <nav
         ref={mobileMenuRef}
         id="mobile-navigation"
-        aria-label="Điều hướng di động"
+        aria-label={t("mobileNav")}
         aria-hidden={!mobileOpen}
         inert={!mobileOpen}
         className={`fixed inset-0 z-40 luxury-dark backdrop-blur-xl transition-all duration-500 lg:hidden flex flex-col items-center justify-center gap-7 px-6 ${
@@ -393,6 +388,7 @@ export default function Navigation() {
           scrolled={false}
           locale={locale}
           onChange={handleLocaleChange}
+          ariaLabel={t("language")}
         />
 
         {/* --- NÚT ĐẶT PHÒNG MOBILE ĐÃ ĐƯỢC CẢI TIẾN --- */}
@@ -403,7 +399,7 @@ export default function Navigation() {
           style={{ fontFamily: "var(--font-sans)" }}
         >
           <span className="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/40 to-transparent transition-transform duration-1000 group-hover:translate-x-full" />
-          <span className="relative z-10">LIÊN HỆ</span>
+          <span className="relative z-10">{t("contact")}</span>
         </Link>
       </nav>
     </>

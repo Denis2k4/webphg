@@ -2,13 +2,12 @@ import Image from "next/image";
 import Link from "next/link";
 import Navigation from "../components/Navigation";
 import Footer from "../components/Footer";
-import Awards from "../components/Awards";
-import DevelopmentPortfolio from "../components/DevelopmentPortfolio";
 
 export const metadata = {
-  title: "Dấu Ấn Phát Triển | Tập Đoàn Phú Hồ Gia",
+  title: "Hệ Thống Khách Sạn | Tập Đoàn Phú Hồ Gia",
   description:
-    "Danh mục khách sạn Boutique, căn hộ dịch vụ và các dự án nghỉ dưỡng đang được Tập đoàn Phú Hồ Gia đầu tư, phát triển và vận hành.",
+    "Khám phá hệ thống khách sạn Boutique và căn hộ dịch vụ do Tập đoàn Phú Hồ Gia trực tiếp đầu tư, phát triển thương hiệu và vận hành tại Hà Nội.",
+  alternates: { canonical: "/khach-san" },
 };
 
 const operatingHotels = [
@@ -254,7 +253,10 @@ export default function KhachSanPage() {
           </div>
         </section>
 
-        <section className="bg-white px-5 py-20 md:py-28 lg:px-8">
+        <section
+          className="scroll-mt-24 bg-white px-5 py-20 md:py-28 lg:px-8"
+          id="can-ho-dich-vu"
+        >
           <div className="mx-auto max-w-[1200px]">
             <header className="mb-12 grid gap-6 lg:grid-cols-2 lg:items-end">
               <div>
@@ -305,8 +307,89 @@ export default function KhachSanPage() {
           </div>
         </section>
 
-        <DevelopmentPortfolio />
-        <Awards compact />
+        <section
+          aria-labelledby="hotel-related-title"
+          className="luxury-surface border-t border-black/10 px-5 py-20 md:py-24 lg:px-8"
+        >
+          <div className="mx-auto max-w-[1200px]">
+            <header className="mb-10 grid gap-5 lg:grid-cols-[0.9fr_1.1fr] lg:items-end">
+              <div>
+                <p className="mb-4 text-xs uppercase tracking-[0.2em] text-gold-ink">
+                  Khám phá thêm
+                </p>
+                <h2
+                  id="hotel-related-title"
+                  className="text-[clamp(2.5rem,5vw,4.5rem)] leading-none text-ink"
+                  style={{ fontFamily: "var(--font-serif)", fontWeight: 400 }}
+                >
+                  Hành Trình Kiến Tạo Của PHG
+                </h2>
+              </div>
+              <p className="max-w-2xl text-sm leading-7 text-muted-foreground lg:justify-self-end lg:text-right">
+                Tiếp nối các điểm lưu trú đang vận hành là danh mục dự án dài
+                hạn và những dấu ấn chất lượng được quốc tế ghi nhận.
+              </p>
+            </header>
+
+            <div className="grid gap-4 md:grid-cols-2">
+              <Link
+                href="/du-an"
+                className="group luxury-dark min-h-64 border border-gold/20 p-7 text-white transition-colors duration-500 hover:border-gold/60 sm:p-9"
+              >
+                <span className="text-[10px] uppercase tracking-[0.2em] text-gold-soft">
+                  Điểm đến tương lai
+                </span>
+                <h3
+                  className="mt-8 text-3xl leading-tight sm:text-4xl"
+                  style={{ fontFamily: "var(--font-serif)", fontWeight: 400 }}
+                >
+                  Danh Mục Dự Án
+                </h3>
+                <p className="mt-4 max-w-md text-sm leading-7 text-white/60">
+                  Khám phá các dự án nghỉ dưỡng ven biển và cao nguyên đang
+                  được PHG nghiên cứu, đầu tư và phát triển.
+                </p>
+                <span className="mt-8 inline-flex items-center gap-3 text-xs uppercase tracking-[0.18em] text-gold-soft">
+                  Xem dự án
+                  <span
+                    aria-hidden="true"
+                    className="transition-transform duration-500 group-hover:translate-x-2"
+                  >
+                    →
+                  </span>
+                </span>
+              </Link>
+
+              <Link
+                href="/giai-thuong"
+                className="group min-h-64 border border-black/10 bg-white p-7 text-ink transition-colors duration-500 hover:border-gold/60 sm:p-9"
+              >
+                <span className="text-[10px] uppercase tracking-[0.2em] text-gold-ink">
+                  Dấu ấn chất lượng
+                </span>
+                <h3
+                  className="mt-8 text-3xl leading-tight sm:text-4xl"
+                  style={{ fontFamily: "var(--font-serif)", fontWeight: 400 }}
+                >
+                  Giải Thưởng Quốc Tế
+                </h3>
+                <p className="mt-4 max-w-md text-sm leading-7 text-muted-foreground">
+                  Tìm hiểu những thành tựu của các thương hiệu lưu trú và ẩm
+                  thực do người Việt Nam kiến tạo.
+                </p>
+                <span className="mt-8 inline-flex items-center gap-3 text-xs uppercase tracking-[0.18em] text-gold-ink">
+                  Xem giải thưởng
+                  <span
+                    aria-hidden="true"
+                    className="transition-transform duration-500 group-hover:translate-x-2"
+                  >
+                    →
+                  </span>
+                </span>
+              </Link>
+            </div>
+          </div>
+        </section>
       </main>
       <Footer />
     </>

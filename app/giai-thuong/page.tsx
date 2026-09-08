@@ -7,6 +7,7 @@ export const metadata = {
   title: "Giải Thưởng Quốc Tế | PHG Group",
   description:
     "Top 10 khách sạn hàng đầu thế giới 2026, nhà hàng Fine Dining số 1 Việt Nam 3 năm liên tiếp. PHG Group — các giải thưởng và sự ghi nhận quốc tế.",
+  alternates: { canonical: "/giai-thuong" },
 };
 
 export default function GiaiThuongPage() {

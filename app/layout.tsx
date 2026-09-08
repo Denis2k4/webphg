@@ -1,6 +1,11 @@
 import type { Metadata } from "next";
 import { Cormorant_Garamond, Be_Vietnam_Pro } from "next/font/google";
+import { NextIntlClientProvider } from "next-intl";
+import { getLocale, getMessages, getTranslations } from "next-intl/server";
 import "./globals.css";
+import DocumentTranslator from "./components/DocumentTranslator";
+import StructuredData from "./components/StructuredData";
+import { DEFAULT_OG_IMAGE, SITE_NAME, SITE_URL } from "./lib/seo";
 
 // Serif font — dùng cho tiêu đề lớn
 const cormorant = Cormorant_Garamond({
@@ -20,32 +25,79 @@ const beVietnam = Be_Vietnam_Pro({
   display: "swap",
 });
 
-export const metadata: Metadata = {
-  title: "Tập Đoàn Phú Hồ Gia | Boutique Hospitality",
-  description:
-    "Tập đoàn Phú Hồ Gia đầu tư, phát triển và vận hành bất động sản du lịch, lưu trú theo mô hình Boutique Hospitality, hướng tới du lịch xanh và phát triển bền vững.",
-  keywords:
-    "Tập đoàn Phú Hồ Gia, PHG, Boutique Hospitality, bản sắc Việt Nam, La Sinfonía, khách sạn boutique, du lịch xanh, phát triển bền vững",
-  openGraph: {
-    title: "Tập Đoàn Phú Hồ Gia | Boutique Hospitality",
-    description:
-      "Bản sắc Việt Nam. Dấu ấn trường tồn. — Hệ sinh thái Boutique Hospitality của Tập đoàn Phú Hồ Gia.",
-    type: "website",
-  },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getTranslations("Metadata");
+  return {
+    metadataBase: new URL(SITE_URL),
+    applicationName: SITE_NAME,
+    title: t("title"),
+    description: t("description"),
+    keywords: t("keywords"),
+    authors: [{ name: SITE_NAME, url: SITE_URL }],
+    creator: SITE_NAME,
+    publisher: SITE_NAME,
+    category: "Boutique Hospitality",
+    manifest: "/manifest.webmanifest",
+    formatDetection: {
+      email: false,
+      address: false,
+      telephone: false,
+    },
+    openGraph: {
+      title: t("title"),
+      description: t("openGraph"),
+      type: "website",
+      siteName: SITE_NAME,
+      url: SITE_URL,
+      locale: (await getLocale()) === "en" ? "en_US" : "vi_VN",
+      images: [
+        {
+          url: DEFAULT_OG_IMAGE,
+          width: 2048,
+          height: 1365,
+          alt: t("title"),
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: t("title"),
+      description: t("description"),
+      images: [DEFAULT_OG_IMAGE],
+    },
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        "max-image-preview": "large",
+        "max-snippet": -1,
+        "max-video-preview": -1,
+      },
+    },
+  };
+}
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
+  const locale = await getLocale();
+  const messages = await getMessages();
+
   return (
     <html
-      lang="vi"
+      lang={locale}
       className={`${cormorant.variable} ${beVietnam.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-paper text-ink">
-        {children}
+        <StructuredData />
+        <NextIntlClientProvider messages={messages}>
+          <DocumentTranslator />
+          {children}
+        </NextIntlClientProvider>
       </body>
     </html>
   );

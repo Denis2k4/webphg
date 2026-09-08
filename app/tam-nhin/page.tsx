@@ -7,6 +7,7 @@ import Partnership from '../components/Partnership';
 export const metadata = {
   title: 'Tầm Nhìn 2040 | PHG Group',
   description: 'Chiến lược phát triển đến 2040: 70 Hotels & Resorts, 3.500 phòng, định giá 1B+ USD. Tập đoàn PHG — hệ sinh thái Boutique Hospitality hàng đầu Việt Nam.',
+  alternates: { canonical: '/tam-nhin' },
 };
 
 export default function TamNhinPage() {

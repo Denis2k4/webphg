@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 const stats = [
   { value: "2019", label: "NĂM THÀNH LẬP" },
   { value: "03", label: "TRỤ CỘT ĐỊNH HƯỚNG" },
@@ -23,7 +25,7 @@ const pillars = [
   },
 ];
 
-export default function Story() {
+export default function Story({ showCta = false }: { showCta?: boolean }) {
   return (
     <section
       className="relative py-20 md:py-28 lg:py-32 px-6 lg:px-8 overflow-hidden bg-white"
@@ -78,6 +80,15 @@ export default function Story() {
             Tập đoàn PHG kiên định với ba trụ cột phát triển: mô hình Boutique,
             di sản hồn Việt và kiến tạo bền vững.
           </p>
+          {showCta ? (
+            <Link
+              className="mt-8 inline-flex min-h-12 items-center gap-4 border border-black/15 px-7 text-[10px] font-medium uppercase tracking-[0.18em] text-ink transition-colors hover:border-gold hover:text-gold-ink sm:text-xs"
+              href="/ve-phg"
+            >
+              Tìm hiểu về Tập đoàn
+              <span aria-hidden="true">→</span>
+            </Link>
+          ) : null}
         </div>
 
         {/* Three Pillars */}

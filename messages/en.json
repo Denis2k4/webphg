@@ -1,0 +1,61 @@
+{
+  "Navigation": {
+    "about": "About PHG",
+    "ecosystem": "Ecosystem",
+    "hotels": "Hotels",
+    "projects": "Projects",
+    "awards": "Awards",
+    "vision": "Vision",
+    "contact": "CONTACT",
+    "language": "Choose language",
+    "mainNav": "Main navigation",
+    "mobileNav": "Mobile navigation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "home": "PHG Group homepage",
+    "company": "Phu Ho Gia Group"
+  },
+  "Hero": {
+    "founded": "Established in 2019",
+    "identity": "Vietnamese Identity",
+    "legacy": "A Timeless Legacy",
+    "description": "Phu Ho Gia Group invests in, develops and operates tourism and hospitality real estate under the Boutique Hospitality model",
+    "values": "Green tourism · Sustainable development · Multi-brand ecosystem",
+    "explore": "DISCOVER PHG",
+    "partner": "PARTNER WITH PHG",
+    "scroll": "Scroll down"
+  },
+  "Footer": {
+    "headline": "A multi-brand Boutique Hospitality ecosystem with a distinctive Vietnamese identity",
+    "description": "Phu Ho Gia Group invests in, develops and operates tourism and hospitality real estate under the Boutique Hospitality model, with a commitment to green tourism and sustainable development.",
+    "tagline": "Vietnamese identity. A timeless legacy.",
+    "group": "Group",
+    "marks": "Highlights",
+    "connect": "Connect",
+    "about": "About PHG Group",
+    "capabilities": "Core Capabilities",
+    "ecosystem": "Ecosystem",
+    "vision": "Vision 2040",
+    "hotels": "Hotel Portfolio",
+    "projects": "Projects in Development",
+    "awards": "International Awards",
+    "booking": "Reservations",
+    "partner": "Partner with PHG",
+    "lasinfonia": "La Sinfonía Vietnam",
+    "headOffice": "Head Office",
+    "addressLine1": "6 Ho Xuan Huong Street, Hai Ba Trung Ward,",
+    "addressLine2": "Hanoi, Vietnam",
+    "contact": "Contact",
+    "website": "Website",
+    "copyright": "© 2026 Phu Ho Gia Group. All rights reserved."
+  },
+  "Metadata": {
+    "title": "Phu Ho Gia Group | Boutique Hospitality",
+    "description": "Phu Ho Gia Group invests in, develops and operates tourism and hospitality real estate under the Boutique Hospitality model, with a commitment to green tourism and sustainable development.",
+    "keywords": "Phu Ho Gia Group, PHG, Boutique Hospitality, Vietnamese identity, La Sinfonía, boutique hotels, green tourism, sustainable development",
+    "openGraph": "Vietnamese identity. A timeless legacy. — The Boutique Hospitality ecosystem of Phu Ho Gia Group."
+  },
+  "About": {
+    "belief": "Guided by that belief, Phu Ho Gia Group was founded with the aspiration to “help elevate the quality of Vietnamese tourism” by creating hospitality brands rooted in Vietnamese identity. At the heart of this journey are the “people of Phu Ho Gia” — individuals who work with intelligence, dedication, responsibility and a desire to contribute, united by a shared belief in positive values and sustainable development."
+  }
+}

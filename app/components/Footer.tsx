@@ -1,5 +1,8 @@
+"use client";
+
 import Image from "next/image";
 import Link from "next/link";
+import { useTranslations } from "next-intl";
 
 function FooterLink({
   children,
@@ -32,43 +35,37 @@ function FooterLink({
   );
 }
 
-const navLinks = [
-  {
-    section: "Tập Đoàn",
-    links: [
-      { label: "Về Tập Đoàn PHG", href: "/ve-phg" },
-      { label: "Nền Tảng Năng Lực", href: "/ve-phg#nang-luc" },
-      { label: "Hệ Sinh Thái", href: "/#ecosystem" },
-      { label: "Tầm Nhìn 2040", href: "/tam-nhin" },
-    ],
-  },
-  {
-    section: "Dấu Ấn",
-    links: [
-      { label: "Hệ Thống Khách Sạn", href: "/khach-san" },
-      { label: "Dự Án Đang Phát Triển", href: "/#projects" },
-      { label: "Giải Thưởng Quốc Tế", href: "/giai-thuong" },
-      { label: "Đặt Phòng", href: "/dat-phong" },
-    ],
-  },
-  {
-    section: "Kết Nối",
-    links: [
-      { label: "Hợp Tác Cùng PHG", href: "mailto:chairman@phuhogiagroup.com" },
-      {
-        label: "chairman@phuhogiagroup.com",
-        href: "mailto:chairman@phuhogiagroup.com",
-      },
-      { label: "(+84) 24 3828 5599", href: "tel:+842438285599" },
-      {
-        label: "La Sinfonía Việt Nam",
-        href: "https://www.lasinfoniavietnam.com",
-      },
-    ],
-  },
-];
-
 export default function Footer() {
+  const t = useTranslations("Footer");
+  const navLinks = [
+    {
+      section: t("group"),
+      links: [
+        { label: t("about"), href: "/ve-phg" },
+        { label: t("capabilities"), href: "/ve-phg#nang-luc" },
+        { label: t("ecosystem"), href: "/he-sinh-thai" },
+        { label: t("vision"), href: "/tam-nhin" },
+      ],
+    },
+    {
+      section: t("marks"),
+      links: [
+        { label: t("hotels"), href: "/khach-san" },
+        { label: t("projects"), href: "/du-an" },
+        { label: t("awards"), href: "/giai-thuong" },
+        { label: t("booking"), href: "/dat-phong" },
+      ],
+    },
+    {
+      section: t("connect"),
+      links: [
+        { label: t("partner"), href: "mailto:chairman@phuhogiagroup.com" },
+        { label: "chairman@phuhogiagroup.com", href: "mailto:chairman@phuhogiagroup.com" },
+        { label: "(+84) 24 3828 5599", href: "tel:+842438285599" },
+        { label: t("lasinfonia"), href: "https://www.lasinfoniavietnam.com" },
+      ],
+    },
+  ];
   return (
     <footer className="luxury-dark text-white" id="contact">
       <div className="border-b border-white/10 px-6 py-14 lg:px-8">
@@ -77,8 +74,7 @@ export default function Footer() {
             className="mx-auto max-w-4xl text-2xl leading-tight text-white/95 md:text-4xl lg:text-5xl"
             style={{ fontFamily: "var(--font-serif)", fontWeight: 400 }}
           >
-            Hệ sinh thái Boutique Hospitality đa thương hiệu mang bản sắc Việt
-            Nam
+            {t("headline")}
           </h3>
         </div>
       </div>
@@ -91,22 +87,20 @@ export default function Footer() {
                 <Image
                   fill
                   src="https://res.cloudinary.com/dixp7zvtk/image/upload/v1776764666/Logo_PHG_while_oov7qz.png"
-                  alt="Tập đoàn Phú Hồ Gia"
+                alt={t("about")}
                   sizes="160px"
                   className="object-contain object-left"
                 />
               </div>
               <p className="max-w-sm text-sm leading-7 text-white/65">
-                Tập đoàn Phú Hồ Gia đầu tư, phát triển và vận hành bất động sản
-                du lịch, lưu trú theo mô hình Boutique Hospitality, hướng tới du
-                lịch xanh và phát triển bền vững.
+                {t("description")}
               </p>
               <div className="mt-8 h-px w-12 bg-gold" />
               <p
                 className="mt-6 text-xl italic text-gold-soft"
                 style={{ fontFamily: "var(--font-serif)" }}
               >
-                Bản sắc Việt Nam. Dấu ấn trường tồn.
+                {t("tagline")}
               </p>
             </div>
 
@@ -129,17 +123,17 @@ export default function Footer() {
           <div className="grid grid-cols-1 gap-7 border-t border-white/10 py-10 md:grid-cols-3">
             <div>
               <p className="mb-2 text-[10px] uppercase tracking-[0.2em] text-gold-soft">
-                Trụ Sở Chính
+                {t("headOffice")}
               </p>
               <p className="text-xs leading-6 text-white/65">
-                Số 6 Hồ Xuân Hương, phường Hai Bà Trưng,
+                {t("addressLine1")}
                 <br />
-                thành phố Hà Nội, Việt Nam
+                {t("addressLine2")}
               </p>
             </div>
             <div>
               <p className="mb-2 text-[10px] uppercase tracking-[0.2em] text-gold-soft">
-                Liên Hệ
+                {t("contact")}
               </p>
               <p className="text-xs leading-6 text-white/65">
                 <a href="tel:+842438285599" className="hover:text-white">
@@ -156,7 +150,7 @@ export default function Footer() {
             </div>
             <div>
               <p className="mb-2 text-[10px] uppercase tracking-[0.2em] text-gold-soft">
-                Website
+                {t("website")}
               </p>
               <a
                 href="https://www.lasinfoniavietnam.com"
@@ -170,7 +164,7 @@ export default function Footer() {
           </div>
 
           <div className="border-t border-white/10 pt-8 text-center text-xs tracking-wide text-white/55 md:text-left">
-            © 2026 Tập đoàn Phú Hồ Gia. Bảo lưu mọi quyền.
+            {t("copyright")}
           </div>
         </div>
       </div>

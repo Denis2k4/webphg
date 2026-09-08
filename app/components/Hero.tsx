@@ -2,8 +2,11 @@
 
 import { useEffect, useState } from "react";
 import { ChevronDown } from "lucide-react";
+import Image from "next/image";
+import { useTranslations } from "next-intl";
 
 export default function Hero() {
+  const t = useTranslations("Hero");
   const [scrollY, setScrollY] = useState(0);
 
   useEffect(() => {
@@ -21,11 +24,16 @@ export default function Hero() {
         className="absolute inset-0 transition-transform duration-100"
         style={{ transform: `translateY(${Math.min(scrollY * 0.18, 110)}px)` }}
       >
-        <img
-          src="https://res.cloudinary.com/dixp7zvtk/image/upload/v1776764104/5O4A1645-copy-2048x1365_ris0gn.jpg"
-          alt="La Sinfonía Del Rey Hotel - PHG Group"
-          className="w-full h-[120%] object-cover"
-        />
+        <div className="relative h-[120%] w-full">
+          <Image
+            fill
+            preload
+            src="https://res.cloudinary.com/dixp7zvtk/image/upload/v1776764104/5O4A1645-copy-2048x1365_ris0gn.jpg"
+            alt="La Sinfonía Del Rey Hotel - PHG Group"
+            sizes="100vw"
+            className="object-cover"
+          />
+        </div>
         <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/45 to-black/85" />
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_0%,rgba(0,0,0,0.34)_100%)]" />
       </div>
@@ -38,7 +46,7 @@ export default function Hero() {
               className="text-gold-soft tracking-[0.26em] text-[10px] md:text-xs uppercase"
               style={{ fontFamily: "var(--font-sans)", fontWeight: 400 }}
             >
-              Thành Lập Năm 2019
+              {t("founded")}
             </span>
             <div className="w-10 md:w-12 h-px bg-gold/80" />
           </div>
@@ -48,10 +56,10 @@ export default function Hero() {
             style={{ fontFamily: "var(--font-serif)", fontWeight: 400 }}
           >
             <span className="block whitespace-nowrap leading-none">
-              Bản Sắc Việt Nam
+              {t("identity")}
             </span>
             <span className="mt-[0.22em] block whitespace-nowrap leading-none italic text-gold-soft">
-              Dấu Ấn Trường Tồn
+              {t("legacy")}
             </span>
           </h1>
 
@@ -59,14 +67,13 @@ export default function Hero() {
             className="text-white/85 text-sm md:text-lg max-w-2xl mx-auto mb-4 leading-relaxed"
             style={{ fontFamily: "var(--font-sans)", fontWeight: 300 }}
           >
-            Tập đoàn Phú Hồ Gia — đầu tư, phát triển và vận hành bất động sản du
-            lịch, lưu trú theo mô hình Boutique Hospitality
+            {t("description")}
           </p>
           <p
             className="text-white/55 text-xs md:text-sm max-w-xl mx-auto mb-10 md:mb-12 tracking-[0.08em]"
             style={{ fontFamily: "var(--font-sans)", fontWeight: 300 }}
           >
-            Du lịch xanh · Phát triển bền vững · Hệ sinh thái đa thương hiệu
+            {t("values")}
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -75,14 +82,14 @@ export default function Hero() {
               className="min-w-44 px-9 py-4 bg-white/5 border border-white/55 text-white text-xs tracking-[0.2em] transition-all duration-500 hover:bg-white hover:text-ink hover:border-white"
               style={{ fontFamily: "var(--font-sans)", fontWeight: 500 }}
             >
-              KHÁM PHÁ PHG
+              {t("explore")}
             </a>
             <a
               href="#dong-hanh"
               className="min-w-44 px-9 py-4 bg-gold border border-gold text-ink text-xs tracking-[0.2em] transition-all duration-500 hover:bg-white hover:border-white"
               style={{ fontFamily: "var(--font-sans)", fontWeight: 500 }}
             >
-              HỢP TÁC CÙNG PHG
+              {t("partner")}
             </a>
           </div>
         </div>
@@ -92,7 +99,7 @@ export default function Hero() {
             className="text-white/40 text-[10px] tracking-[0.3em] uppercase"
             style={{ fontFamily: "var(--font-sans)" }}
           >
-            Cuộn xuống
+            {t("scroll")}
           </span>
           <ChevronDown
             className="w-5 h-5 text-gold/70 animate-bounce"

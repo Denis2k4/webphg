@@ -1,0 +1,61 @@
+{
+  "Navigation": {
+    "about": "Về PHG",
+    "ecosystem": "Hệ Sinh Thái",
+    "hotels": "Khách Sạn",
+    "projects": "Dự Án",
+    "awards": "Giải Thưởng",
+    "vision": "Tầm Nhìn",
+    "contact": "LIÊN HỆ",
+    "language": "Chọn ngôn ngữ",
+    "mainNav": "Điều hướng chính",
+    "mobileNav": "Điều hướng di động",
+    "openMenu": "Mở menu",
+    "closeMenu": "Đóng menu",
+    "home": "Trang chủ PHG Group",
+    "company": "Tập đoàn Phú Hồ Gia"
+  },
+  "Hero": {
+    "founded": "Thành Lập Năm 2019",
+    "identity": "Bản Sắc Việt Nam",
+    "legacy": "Dấu Ấn Trường Tồn",
+    "description": "Tập đoàn Phú Hồ Gia — đầu tư, phát triển và vận hành bất động sản du lịch, lưu trú theo mô hình Boutique Hospitality",
+    "values": "Du lịch xanh · Phát triển bền vững · Hệ sinh thái đa thương hiệu",
+    "explore": "KHÁM PHÁ PHG",
+    "partner": "HỢP TÁC CÙNG PHG",
+    "scroll": "Cuộn xuống"
+  },
+  "Footer": {
+    "headline": "Hệ sinh thái Boutique Hospitality đa thương hiệu mang bản sắc Việt Nam",
+    "description": "Tập đoàn Phú Hồ Gia đầu tư, phát triển và vận hành bất động sản du lịch, lưu trú theo mô hình Boutique Hospitality, hướng tới du lịch xanh và phát triển bền vững.",
+    "tagline": "Bản sắc Việt Nam. Dấu ấn trường tồn.",
+    "group": "Tập Đoàn",
+    "marks": "Dấu Ấn",
+    "connect": "Kết Nối",
+    "about": "Về Tập Đoàn PHG",
+    "capabilities": "Nền Tảng Năng Lực",
+    "ecosystem": "Hệ Sinh Thái",
+    "vision": "Tầm Nhìn 2040",
+    "hotels": "Hệ Thống Khách Sạn",
+    "projects": "Dự Án Đang Phát Triển",
+    "awards": "Giải Thưởng Quốc Tế",
+    "booking": "Đặt Phòng",
+    "partner": "Hợp Tác Cùng PHG",
+    "lasinfonia": "La Sinfonía Việt Nam",
+    "headOffice": "Trụ Sở Chính",
+    "addressLine1": "Số 6 Hồ Xuân Hương, phường Hai Bà Trưng,",
+    "addressLine2": "thành phố Hà Nội, Việt Nam",
+    "contact": "Liên Hệ",
+    "website": "Website",
+    "copyright": "© 2026 Tập đoàn Phú Hồ Gia. Bảo lưu mọi quyền."
+  },
+  "Metadata": {
+    "title": "Tập Đoàn Phú Hồ Gia | Boutique Hospitality",
+    "description": "Tập đoàn Phú Hồ Gia đầu tư, phát triển và vận hành bất động sản du lịch, lưu trú theo mô hình Boutique Hospitality, hướng tới du lịch xanh và phát triển bền vững.",
+    "keywords": "Tập đoàn Phú Hồ Gia, PHG, Boutique Hospitality, bản sắc Việt Nam, La Sinfonía, khách sạn boutique, du lịch xanh, phát triển bền vững",
+    "openGraph": "Bản sắc Việt Nam. Dấu ấn trường tồn. — Hệ sinh thái Boutique Hospitality của Tập đoàn Phú Hồ Gia."
+  },
+  "About": {
+    "belief": "Từ niềm tin ấy, Tập đoàn Phú Hồ Gia được thành lập với khát vọng “góp phần hoàn thiện chất lượng du lịch Việt Nam” thông qua việc kiến tạo những thương hiệu lưu trú mang bản sắc Việt Nam. Nền tảng của hành trình ấy chính là “con người Phú Hồ Gia” — những con người làm việc bằng trí tuệ, tận tâm, tinh thần trách nhiệm và khát khao cống hiến, cùng chung niềm tin vào những giá trị tốt đẹp và sự phát triển bền vững."
+  }
+}

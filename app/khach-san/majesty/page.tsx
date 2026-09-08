@@ -39,6 +39,7 @@ export const metadata = {
   title: 'La Sinfonía Majesty Hotel & Spa | PHG Group',
   description:
     'La Sinfonía Majesty Hotel & Spa tại 01-01B Cầu Gỗ, Hoàn Kiếm, Hà Nội — 27 phòng lưu trú, 4 phòng Spa, 1 nhà hàng và 1 Skybar.',
+  alternates: { canonical: '/khach-san/majesty' },
 };
 
 export default function MajestyPage() {

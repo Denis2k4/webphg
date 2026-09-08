@@ -6,6 +6,7 @@ export const metadata = {
   title: 'Đặt Phòng La Sinfonía | Tập Đoàn Phú Hồ Gia',
   description:
     'Kết nối với website chính thức của La Sinfonía Việt Nam để tìm hiểu và đặt phòng tại hệ thống khách sạn Boutique ở Hà Nội.',
+  alternates: { canonical: '/dat-phong' },
 };
 
 const hotels = [
